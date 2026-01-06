@@ -1,0 +1,49 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ======================
+# PyCharm / JetBrains
+# ======================
+.idea/
+*.iml
+
+# ======================
+# OS
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Jupyter
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# Build / dist
+# ======================
+build/
+dist/
+*.egg-info/
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# Data (CV проекты)
+# ======================
+data/raw/*
+data/results/*
+!data/raw/.gitkeep
+!data/results/.gitkeep
